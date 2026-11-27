@@ -21,7 +21,7 @@ export default function Dashboard() {
     return (
         <div className="flex flex-col gap-8">
             <div className="rounded-2xl bg-gradient-to-r from-blue-900 to-blue-700 px-6 py-8 text-white shadow-lg">
-                <h1 className="text-3xl font-bold">Bonjour {firstName} 👋</h1>
+                <h1 className="text-3xl font-bold">Bonjour {firstName} </h1>
                 <p className="mt-2 text-blue-100">Continuez votre apprentissage là où vous vous êtes arrêté.</p>
             </div>
 
